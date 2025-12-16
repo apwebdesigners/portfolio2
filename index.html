@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse Gym - Snaga. Zdravlje. Zajednica.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .hero-home {
+            min-height: 100vh !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 0 !important;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(120deg, #ef233c 0%, #0b132b 100%), url('https://images.unsplash.com/photo-1517960413843-0aee8e2d471c?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            opacity: 0.7;
+            z-index: 1;
+            animation: floatBg 10s ease-in-out infinite;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: #fff;
+            width: 100%;
+            padding: 60px 20px;
+        }
+        .hero-content h1 {
+            font-size: clamp(2.5em, 8vw, 5em);
+            font-weight: 900;
+            letter-spacing: 3px;
+            margin: 0 0 20px 0;
+            text-shadow: 0 4px 24px #000b, 0 1px 0 #ef233c;
+            animation: slideDown 0.8s ease-out;
+        }
+        .hero-sub {
+            font-size: clamp(1em, 4vw, 2em);
+            font-weight: 500;
+            color: #f0f0f0;
+            text-shadow: 0 2px 8px #0008;
+            margin: 0;
+            animation: slideUp 0.8s ease-out 0.2s both;
+        }
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes floatBg {
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-8px) scale(1.02); }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="logo" href="index.html">Pulse Gym</a>
+            <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Početak</a></li>
+                <li><a href="treninzi.html">Treninzi</a></li>
+                <li><a href="clanstvo.html">Članstvo</a></li>
+                <li><a href="treneri.html">Treneri</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="o-nama.html">O nama</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero hero-home">
+            <div class="hero-bg"></div>
+            <div class="hero-content">
+                <h1>Pulse Gym</h1>
+                <p class="hero-sub">Snaga. Zdravlje. Zajednica.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Pulse Gym. Sva prava pridržana.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pulse Gym – Kontaktirajte nas.">
+    <title>Kontakt | Pulse Gym</title>
+    <link rel="icon" href="fake.jfif" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="logo" href="index.html">Pulse Gym</a>
+            <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Početak</a></li>
+                <li><a href="treninzi.html">Treninzi</a></li>
+                <li><a href="clanstvo.html">Članstvo</a></li>
+                <li><a href="treneri.html">Treneri</a></li>
+                <li><a href="kontakt.html" class="btn btn-primary">Kontakt</a></li>
+                <li><a href="o-nama.html">O nama</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="section section-cta">
+            <div class="section-head">
+                <h2>Kontakt</h2>
+                <p>Recite nam što trebate – javit ćemo se brzo i odgovoriti na sva pitanja.</p>
+            </div>
+            <p style="text-align:center;color:#3a506b;margin-bottom:24px;">📞 +385 1 234 5678 | 📧 info@pulsegym.com</p>
+            <form class="contact-form" name="contact" netlify>
+                <div class="form-row">
+                    <label for="name">Ime i prezime</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-row">
+                    <label for="message">Poruka</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Pošalji</button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Pulse Gym. Sva prava pridržana.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

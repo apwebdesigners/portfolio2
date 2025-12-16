@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Pulse Gym – Treninzi za sve razine.">
+    <title>Treninzi | Pulse Gym</title>
+    <link rel="icon" href="fake.jfif" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="logo" href="index.html">Pulse Gym</a>
+            <button class="nav-toggle" aria-label="Otvori izbornik" aria-expanded="false">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Početak</a></li>
+                <li><a href="treninzi.html" class="btn btn-primary">Treninzi</a></li>
+                <li><a href="clanstvo.html">Članstvo</a></li>
+                <li><a href="treneri.html">Treneri</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="o-nama.html">O nama</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="section">
+            <div class="section-head">
+                <h2>Treninzi</h2>
+                <p>Programi za sve razine – od početnika do naprednih.</p>
+            </div>
+            <blockquote style="font-size:1.2em;color:#ef233c;font-style:italic;margin-bottom:32px;display:flex;align-items:center;gap:10px;">
+                <span aria-hidden="true" style="font-size:1.5em;">🏆</span>
+                "Svaki trening je korak prema boljoj verziji sebe!"
+            </blockquote>
+            <blockquote style="font-size:1.2em;color:#ef233c;font-style:italic;margin-bottom:32px;display:flex;align-items:center;gap:10px;">
+                <span aria-hidden="true" style="font-size:1.5em;">🏆</span>
+                "Svaki trening je prilika za napredak. Pridruži se i osjeti razliku!"
+            </blockquote>
+            <div class="cards">
+                <article class="card" style="overflow:hidden;">
+                    <img src="https://images.unsplash.com/photo-1517960413843-0aee8e2d471c?auto=format&fit=crop&w=600&q=80" alt="Snaga i kondicija" style="width:100%;height:160px;object-fit:cover;border-radius:8px 8px 0 0;margin-bottom:12px;">
+                    <h3>Snaga & Kondicija <span style="font-size:1.2em;">💪</span></h3>
+                    <p>Treninzi s utezima i funkcionalne vježbe za snagu i izdržljivost.</p>
+                    <ul style="margin:10px 0 0 18px;color:#3a506b;font-size:15px;">
+                        <li>Individualni i grupni treninzi</li>
+                        <li>Planovi za početnike i napredne</li>
+                        <li>Praćenje napretka</li>
+                    </ul>
+                </article>
+                <article class="card" style="overflow:hidden;">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="HIIT i kardio" style="width:100%;height:160px;object-fit:cover;border-radius:8px 8px 0 0;margin-bottom:12px;">
+                    <h3>HIIT & Kardio <span style="font-size:1.2em;">🔥</span></h3>
+                    <p>Intenzivne sesije za sagorijevanje kalorija i bolju kondiciju.</p>
+                    <ul style="margin:10px 0 0 18px;color:#3a506b;font-size:15px;">
+                        <li>Intervalni treninzi visokog intenziteta</li>
+                        <li>Trčanje, bicikl, veslanje</li>
+                        <li>Motivirajuća atmosfera</li>
+                    </ul>
+                </article>
+                <article class="card" style="overflow:hidden;">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80" alt="Mobilnost i oporavak" style="width:100%;height:160px;object-fit:cover;border-radius:8px 8px 0 0;margin-bottom:12px;">
+                    <h3>Mobilnost & Oporavak <span style="font-size:1.2em;">🧘‍♂️</span></h3>
+                    <p>Istezanje, mobilnost i relaksacija za zdravu izvedbu.</p>
+                    <ul style="margin:10px 0 0 18px;color:#3a506b;font-size:15px;">
+                        <li>Vođene grupe opuštanja</li>
+                        <li>Prevencija ozljeda</li>
+                        <li>Regeneracija tijela i uma</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>© <span id="year"></span> Pulse Gym. Sva prava pridržana.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
